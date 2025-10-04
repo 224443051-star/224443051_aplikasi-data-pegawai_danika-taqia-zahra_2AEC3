@@ -1,0 +1,3 @@
+- [x] Adjust sidebar to use SVG with <image> for the logo icon in resources/views/layouts/sidebar.blade.php
+- [x] Adjust dashboard.admin.blade.php to fit the project: remove duplicate HTML, use dynamic data from controller
+- [x] Fix chart rendering in admin dashboard by removing fixed canvas size and adding proper CSS styling
